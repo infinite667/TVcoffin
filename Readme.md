@@ -485,25 +485,6 @@ Users are responsible for obtaining explicit authorization and ensuring complian
 
 </div>
 
-TVCoffin is an independent cybersecurity research project developed by Murat Mehmeti to investigate authentication mechanisms, communication security and potential vulnerabilities within remote administration software.
-
-### Research Interests
-
-- Vulnerability Research
-- Binary Security
-- Protocol Analysis
-- Reverse Engineering
-- Authentication Security
-- Memory Safety
-- Penetration Testing
-- Enterprise Security
-- Endpoint Security
-- Threat Detection
-
----
-
-**Authentication. Trust. Execution.**
-
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GITHUB-INFINITE667-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/infinite667)
