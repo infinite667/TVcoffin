@@ -1,4 +1,4 @@
-# TVCoffin — TeamViewer Security Research
+<h1 align="center">TVCoffin — TeamViewer Security Research</h1>
 
 <div align="center">
 
