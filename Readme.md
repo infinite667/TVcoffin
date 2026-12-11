@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Language: Python](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square) ![Target: Cross-platform](https://img.shields.io/badge/Target-Cross-platform-5B6CFF?style=flat-square) ![Project: Security Research](https://img.shields.io/badge/Project-Security%20Research-5B6CFF?style=flat-square)
+![Language: Python](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square) ![Target: Cross-platform](https://img.shields.io/badge/Target-Cross--platform-5B6CFF?style=flat-square) ![Project: Security Research](https://img.shields.io/badge/Project-Security%20Research-5B6CFF?style=flat-square)
 
 *A TeamViewer security-research project with assessment, protocol-analysis, and laboratory components.*
 
