@@ -17,52 +17,28 @@
 - [Overview](#overview)
 - [Vulnerability Details](#vulnerability-details)
 - [Project Architecture](#project-architecture)
-  - [Authentication Research](#authentication-research)
-  - [Protocol Research](#protocol-research)
-  - [Memory Safety Research](#memory-safety-research)
-  - [Environment Assessment](#environment-assessment)
-  - [Laboratory Infrastructure](#laboratory-infrastructure)
 - [Features](#features)
-  - [Security Research](#security-research)
-  - [Installation Assessment](#installation-assessment)
-  - [Framework Components](#framework-components)
-  - [Laboratory Environment](#laboratory-environment)
 - [Affected Products](#affected-products)
-  - [Version Assessment](#version-assessment)
 - [Research Components](#research-components)
-  - [01 — TVCoffin Core](#01-tvcoffin-core)
-  - [02 — TVCoffin Scanner](#02-tvcoffin-scanner)
-  - [03 — TVCoffin Setup](#03-tvcoffin-setup)
-- [Laboratory Environment](#laboratory-environment-1)
-  - [Laboratory Security Requirements](#laboratory-security-requirements)
+- [Laboratory Environment](#laboratory-environment)
 - [Assessment Results](#assessment-results)
-  - [Important Distinction](#important-distinction)
 - [Security Impact](#security-impact)
-  - [CIA Triad](#cia-triad)
-  - [Enterprise Security Implications](#enterprise-security-implications)
 - [Attack Surface](#attack-surface)
 - [Limitations](#limitations)
 - [Detection and Monitoring](#detection-and-monitoring)
-  - [Potential Indicators](#potential-indicators)
-  - [Recommended Monitoring Sources](#recommended-monitoring-sources)
 - [Mitigation](#mitigation)
-  - [Defense-in-Depth](#defense-in-depth)
-  - [Official Resources](#official-resources)
 - [Project Structure](#project-structure)
-  - [File Responsibilities](#file-responsibilities)
-- [Researcher](#researcher)
-  - [Murat Mehmeti](#murat-mehmeti)
-  - [Research Interests](#research-interests)
 - [Responsible Disclosure](#responsible-disclosure)
 - [Disclaimer](#disclaimer)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 **When trust becomes the attack surface.**
 
 </div>
-
 
 ## Overview
 
@@ -470,35 +446,6 @@ TVCoffin/
 
 ---
 
-## Researcher
-
-<div align="center">
-
-### Murat Mehmeti
-
-**Cybersecurity Research | Penetration Testing | IT & Security**
-
-[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
-
-</div>
-
-TVCoffin is an independent cybersecurity research project developed by Murat Mehmeti to investigate authentication mechanisms, communication security and potential vulnerabilities within remote administration software.
-
-### Research Interests
-
-- Vulnerability Research
-- Binary Security
-- Protocol Analysis
-- Reverse Engineering
-- Authentication Security
-- Memory Safety
-- Penetration Testing
-- Enterprise Security
-- Endpoint Security
-- Threat Detection
-
----
-
 ## Responsible Disclosure
 
 TVCoffin is intended to support security awareness, vulnerability assessment and defensive research.
@@ -528,24 +475,33 @@ The developer does not authorize or encourage malicious activity.
 
 Users are responsible for obtaining explicit authorization and ensuring compliance with applicable laws and regulations.
 
----
+## Researcher
 
 <div align="center">
 
+### Murat Mehmeti
 
-**Authentication. Trust. Execution.**
-
-**Developed by Murat Mehmeti | infinite667**
-
-![Security Research](https://img.shields.io/badge/Security-Research-darkred?style=for-the-badge)
-![Project](https://img.shields.io/badge/Project-TVCoffin-black?style=for-the-badge)
-
-[![GitHub](https://img.shields.io/badge/Follow-infinite667-black?style=flat-square&logo=github)](https://github.com/infinite667)
-
-⭐ Star this repository if you find the research useful.
+**Cybersecurity Research | Penetration Testing | IT & Security**
 
 </div>
 
-## Maintainer
+TVCoffin is an independent cybersecurity research project developed by Murat Mehmeti to investigate authentication mechanisms, communication security and potential vulnerabilities within remote administration software.
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+### Research Interests
+
+- Vulnerability Research
+- Binary Security
+- Protocol Analysis
+- Reverse Engineering
+- Authentication Security
+- Memory Safety
+- Penetration Testing
+- Enterprise Security
+- Endpoint Security
+- Threat Detection
+
+---
+
+**Authentication. Trust. Execution.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
