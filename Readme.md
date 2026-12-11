@@ -1,19 +1,61 @@
-# ⚰️ TVCoffin — TeamViewer Security Research
+# TVCoffin — TeamViewer Security Research
 
 <div align="center">
 
-[![Python](https://img.shields.io/badge/Python-3.x-blue.svg?logo=python)](https://www.python.org/)
-[![Bash](https://img.shields.io/badge/Bash-Supported-black.svg?logo=gnubash)](https://www.gnu.org/software/bash/)
-[![Docker](https://img.shields.io/badge/Docker-Lab-2496ED.svg?logo=docker)](https://www.docker.com/)
-![Target](https://img.shields.io/badge/Target-TeamViewer-0055FF.svg)
-![Research](https://img.shields.io/badge/Research-Authentication%20Bypass-darkred.svg)
-![Type](https://img.shields.io/badge/Type-RCE%20Research-red.svg)
-![Status](https://img.shields.io/badge/Status-Experimental-orange.svg)
-[![Author](https://img.shields.io/badge/Author-infinite667-black.svg?logo=github)](https://github.com/infinite667)
+![Language: Python](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square) ![Target: Cross-platform](https://img.shields.io/badge/Target-Cross-platform-5B6CFF?style=flat-square) ![Project: Security Research](https://img.shields.io/badge/Project-Security%20Research-5B6CFF?style=flat-square)
 
-*An independent security research framework investigating authentication boundaries, protocol state validation, memory safety and potential remote code execution within TeamViewer.*
+*A TeamViewer security-research project with assessment, protocol-analysis, and laboratory components.*
 
-**Developed by Murat Mehmeti — infinite667**
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Vulnerability Details](#vulnerability-details)
+- [Project Architecture](#project-architecture)
+  - [Authentication Research](#authentication-research)
+  - [Protocol Research](#protocol-research)
+  - [Memory Safety Research](#memory-safety-research)
+  - [Environment Assessment](#environment-assessment)
+  - [Laboratory Infrastructure](#laboratory-infrastructure)
+- [Features](#features)
+  - [Security Research](#security-research)
+  - [Installation Assessment](#installation-assessment)
+  - [Framework Components](#framework-components)
+  - [Laboratory Environment](#laboratory-environment)
+- [Affected Products](#affected-products)
+  - [Version Assessment](#version-assessment)
+- [Research Components](#research-components)
+  - [01 — TVCoffin Core](#01-tvcoffin-core)
+  - [02 — TVCoffin Scanner](#02-tvcoffin-scanner)
+  - [03 — TVCoffin Setup](#03-tvcoffin-setup)
+- [Laboratory Environment](#laboratory-environment-1)
+  - [Laboratory Security Requirements](#laboratory-security-requirements)
+- [Assessment Results](#assessment-results)
+  - [Important Distinction](#important-distinction)
+- [Security Impact](#security-impact)
+  - [CIA Triad](#cia-triad)
+  - [Enterprise Security Implications](#enterprise-security-implications)
+- [Attack Surface](#attack-surface)
+- [Limitations](#limitations)
+- [Detection and Monitoring](#detection-and-monitoring)
+  - [Potential Indicators](#potential-indicators)
+  - [Recommended Monitoring Sources](#recommended-monitoring-sources)
+- [Mitigation](#mitigation)
+  - [Defense-in-Depth](#defense-in-depth)
+  - [Official Resources](#official-resources)
+- [Project Structure](#project-structure)
+  - [File Responsibilities](#file-responsibilities)
+- [Researcher](#researcher)
+  - [Murat Mehmeti](#murat-mehmeti)
+  - [Research Interests](#research-interests)
+- [Responsible Disclosure](#responsible-disclosure)
+- [Disclaimer](#disclaimer)
+- [Maintainer](#maintainer)
 
 ---
 
@@ -21,31 +63,8 @@
 
 </div>
 
----
 
-## 📖 Table of Contents
-
-- [Overview](#-overview)
-- [Vulnerability Details](#-vulnerability-details)
-- [Project Architecture](#-project-architecture)
-- [Features](#-features)
-- [Affected Products](#-affected-products)
-- [Research Components](#-research-components)
-- [Laboratory Environment](#-laboratory-environment)
-- [Assessment Results](#-assessment-results)
-- [Security Impact](#-security-impact)
-- [Attack Surface](#-attack-surface)
-- [Limitations](#-limitations)
-- [Detection and Monitoring](#-detection-and-monitoring)
-- [Mitigation](#-mitigation)
-- [Project Structure](#-project-structure)
-- [Researcher](#-researcher)
-- [Responsible Disclosure](#-responsible-disclosure)
-- [Disclaimer](#-disclaimer)
-
----
-
-## 🚀 Overview
+## Overview
 
 **TVCoffin** is a Python-based security research framework designed to investigate potential vulnerabilities within TeamViewer's authentication mechanisms, communication protocol and internal session management.
 
@@ -59,7 +78,7 @@ Unlike a standalone vulnerability demonstration, TVCoffin incorporates dedicated
 
 ---
 
-## 🔍 Vulnerability Details
+## Vulnerability Details
 
 | Property | Description |
 |---|---|
@@ -86,7 +105,7 @@ The version threshold and security classifications represented in the implementa
 
 ---
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 TVCoffin consists of three primary research components.
 
@@ -118,9 +137,9 @@ Provides a container-based environment intended for controlled security research
 
 ---
 
-## ✨ Features
+## Features
 
-### 🔬 Security Research
+### Security Research
 
 - Authentication-state analysis.
 - Communication protocol research.
@@ -130,7 +149,7 @@ Provides a container-based environment intended for controlled security research
 - Potential unauthorized execution impact research.
 - Remote-access security assessment.
 
-### 🔎 Installation Assessment
+### Installation Assessment
 
 - Local TeamViewer installation detection.
 - Installed version identification.
@@ -140,7 +159,7 @@ Provides a container-based environment intended for controlled security research
 - Protocol identification.
 - Patch assessment support.
 
-### 🧰 Framework Components
+### Framework Components
 
 - Modular Python implementation.
 - Python standard-library networking.
@@ -150,7 +169,7 @@ Provides a container-based environment intended for controlled security research
 - Configurable connection timeouts.
 - Bash-based laboratory automation.
 
-### 🐳 Laboratory Environment
+### Laboratory Environment
 
 - Docker-based provisioning.
 - Ubuntu-based research environment.
@@ -160,7 +179,7 @@ Provides a container-based environment intended for controlled security research
 
 ---
 
-## 📦 Affected Products
+## Affected Products
 
 The following TeamViewer products are referenced by the research implementation.
 
@@ -185,7 +204,7 @@ Product editions, operating systems, binary builds and security update levels ma
 
 ---
 
-## ⚙️ Research Components
+## Research Components
 
 ### 01 — TVCoffin Core
 
@@ -226,7 +245,7 @@ The current setup requests privileged container access and publishes service int
 
 ---
 
-## 🐳 Laboratory Environment
+## Laboratory Environment
 
 | Component | Configuration |
 |---|---|
@@ -253,7 +272,7 @@ Docker alone should not be treated as a sufficient security boundary for potenti
 
 ---
 
-## 📊 Assessment Results
+## Assessment Results
 
 TVCoffin's assessment component provides information that can assist with software inventory and vulnerability management.
 
@@ -275,7 +294,7 @@ Confirmed vulnerability findings require independently collected evidence demons
 
 ---
 
-## 💀 Security Impact
+## Security Impact
 
 If the investigated security weaknesses are confirmed, potential consequences may include:
 
@@ -308,7 +327,7 @@ A compromise of its security boundaries could affect confidentiality, operationa
 
 ---
 
-## 🎯 Attack Surface
+## Attack Surface
 
 TVCoffin investigates the security boundaries associated with:
 
@@ -326,7 +345,7 @@ The project emphasizes the importance of enforcing consistent authorization chec
 
 ---
 
-## 🚧 Limitations
+## Limitations
 
 TVCoffin is an experimental research implementation and should not be treated as a fully validated exploitation or vulnerability assessment framework.
 
@@ -347,7 +366,7 @@ Research findings should always distinguish observed behavior from theoretical c
 
 ---
 
-## 🛡️ Detection and Monitoring
+## Detection and Monitoring
 
 Security teams should monitor TeamViewer environments for unusual authentication, session and operating system activity.
 
@@ -383,7 +402,7 @@ Indicators should be correlated with legitimate TeamViewer activity to minimize 
 
 ---
 
-## 🔐 Mitigation
+## Mitigation
 
 Organizations using TeamViewer should implement appropriate security controls across their remote administration infrastructure.
 
@@ -422,7 +441,7 @@ Organizations using TeamViewer should implement appropriate security controls ac
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 TVCoffin/
@@ -451,7 +470,7 @@ TVCoffin/
 
 ---
 
-## 👨‍💻 Researcher
+## Researcher
 
 <div align="center">
 
@@ -480,7 +499,7 @@ TVCoffin is an independent cybersecurity research project developed by Murat Meh
 
 ---
 
-## 📢 Responsible Disclosure
+## Responsible Disclosure
 
 TVCoffin is intended to support security awareness, vulnerability assessment and defensive research.
 
@@ -492,7 +511,7 @@ Operational exploitation instructions, remote-shell deployment procedures and se
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This project is intended strictly for:
 
@@ -513,7 +532,6 @@ Users are responsible for obtaining explicit authorization and ensuring complian
 
 <div align="center">
 
-# ⚰️ TVCOFFIN
 
 **Authentication. Trust. Execution.**
 
@@ -527,3 +545,7 @@ Users are responsible for obtaining explicit authorization and ensuring complian
 ⭐ Star this repository if you find the research useful.
 
 </div>
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
